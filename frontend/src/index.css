@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Nebula Noir Design System
+   Semantic theme tokens (HSL only)
+   ============================================================ */
+
+@layer base {
+  :root {
+    /* Core */
+    --background: 216 57% 3%;
+    --foreground: 210 40% 93%;
+
+    /* Surfaces */
+    --card: 215 35% 9%;
+    --card-foreground: 210 40% 93%;
+    --popover: 215 35% 9%;
+    --popover-foreground: 210 40% 93%;
+
+    /* Brand */
+    --primary: 169 78% 56%;
+    --primary-foreground: 216 57% 3%;
+    --secondary: 215 25% 20%;
+    --secondary-foreground: 210 40% 93%;
+
+    /* Functional */
+    --muted: 215 25% 20%;
+    --muted-foreground: 214 17% 59%;
+    --accent: 271 80% 61%;
+    --accent-foreground: 210 40% 93%;
+    --destructive: 351 100% 65%;
+    --destructive-foreground: 210 40% 93%;
+    --success: 158 100% 50%;
+    --success-foreground: 216 57% 3%;
+
+    /* UI */
+    --border: 215 25% 15%;
+    --input: 215 25% 15%;
+    --ring: 169 78% 56%;
+    --radius: 0.5rem;
+
+    /* Charts */
+    --chart-1: 169 78% 56%;
+    --chart-2: 158 100% 50%;
+    --chart-3: 351 100% 65%;
+    --chart-4: 271 80% 61%;
+    --chart-5: 38 92% 50%;
+
+    /* Sidebar */
+    --sidebar-background: 216 57% 3%;
+    --sidebar-foreground: 210 40% 93%;
+    --sidebar-primary: 169 78% 56%;
+    --sidebar-primary-foreground: 216 57% 3%;
+    --sidebar-accent: 215 35% 9%;
+    --sidebar-accent-foreground: 210 40% 93%;
+    --sidebar-border: 215 25% 15%;
+    --sidebar-ring: 169 78% 56%;
+  }
+
+  /* ============================================================
+     Minimal global styles (SAFE)
+     ============================================================ */
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: Inter, Poppins, system-ui, sans-serif;
+    @apply font-sans antialiased;
+  }
+
+  /* DO NOT force borders globally */
+  /* Components decide their own borders */
+}
